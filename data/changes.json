@@ -1,623 +1,404 @@
 {
   "meta": {
     "source": "https://www.zs-1.edu.pl/index.php/plan-lekcji/zmiany-do-planu",
-    "updated_at": "2026-12-16T10:03:43.558717+01:00",
-    "published_date": "2026-12-16",
-    "page_title": "2026-12-16",
-    "message_count": 70,
+    "updated_at": "2026-12-17T02:15:11.523889+01:00",
+    "published_date": "2026-12-17",
+    "page_title": "2026-12-17",
+    "message_count": 57,
     "status": "ok"
   },
   "messages": [
     {
-      "id": "2026-12-16:ogolne:1",
-      "date": "2026-12-16",
+      "id": "2026-12-17:ogolne:1",
+      "date": "2026-12-17",
       "class_name": null,
       "lesson_numbers": [],
       "group": null,
       "teacher": null,
       "room": null,
       "scope": "general",
-      "raw_text": "Na lekcjach 2, 3, 4 odbywa się próbny egzamin maturalny z j. angielskiego – prosimy o zachowanie ciszy i spokoju w pobliżu sal aula, ST, 9, 11, 107, 110"
+      "raw_text": "Na lekcjach 3, 4, 5, 6, 7 odbywa się próbny egzamin maturalny z j. polskiego – prosimy o zachowanie ciszy i spokoju w pobliżu sal ST, 9, 11, aula, 107, 110"
     },
     {
-      "id": "2026-12-16:ogolne:2",
-      "date": "2026-12-16",
+      "id": "2026-12-17:ogolne:2",
+      "date": "2026-12-17",
       "class_name": null,
       "lesson_numbers": [],
       "group": null,
       "teacher": null,
       "room": null,
       "scope": "general",
-      "raw_text": "Tradycyjne świąteczne spotkania klasowe rozpoczynają się od lekcji 5 (10:45) – młodzież spotyka się z wychowawcami oraz zaproszonymi gośćmi w salach wg poniższego przydziału:"
+      "raw_text": "Klasa 4B na wycieczce do Katowic – osoby nieuczestniczące w wyjeździe przychodzą na zajęcia zgodnie z planem klasy 4A"
     },
     {
-      "id": "2026-12-16:ogolne:3",
-      "date": "2026-12-16",
-      "class_name": null,
-      "lesson_numbers": [],
-      "group": null,
-      "teacher": null,
-      "room": null,
-      "scope": "general",
-      "raw_text": "Klasa 1a – sala nr 110"
+      "id": "2026-12-17:1A:3",
+      "date": "2026-12-17",
+      "class_name": "1A",
+      "lesson_numbers": [
+        7
+      ],
+      "group": "1",
+      "teacher": "Totoś",
+      "room": "212",
+      "scope": "lesson",
+      "raw_text": "Lekcja 7 grupa 1 – p. Totoś zmiana sali na s. 212"
     },
     {
-      "id": "2026-12-16:ogolne:4",
-      "date": "2026-12-16",
-      "class_name": null,
-      "lesson_numbers": [],
-      "group": null,
-      "teacher": null,
-      "room": null,
-      "scope": "general",
-      "raw_text": "Klasa 1b – sala nr 212B"
-    },
-    {
-      "id": "2026-12-16:ogolne:5",
-      "date": "2026-12-16",
-      "class_name": null,
-      "lesson_numbers": [],
-      "group": null,
-      "teacher": null,
-      "room": null,
-      "scope": "general",
-      "raw_text": "Klasa 1c – spotkanie w innym terminie"
-    },
-    {
-      "id": "2026-12-16:ogolne:6",
-      "date": "2026-12-16",
-      "class_name": null,
-      "lesson_numbers": [],
-      "group": null,
-      "teacher": null,
-      "room": null,
-      "scope": "general",
-      "raw_text": "klasa 1cp - spotkanie poza szkołą"
-    },
-    {
-      "id": "2026-12-16:ogolne:7",
-      "date": "2026-12-16",
-      "class_name": null,
-      "lesson_numbers": [],
-      "group": null,
-      "teacher": null,
-      "room": null,
-      "scope": "general",
-      "raw_text": "Klasa 1cr – spotkanie poza szkołą"
-    },
-    {
-      "id": "2026-12-16:ogolne:8",
-      "date": "2026-12-16",
-      "class_name": null,
-      "lesson_numbers": [],
-      "group": null,
-      "teacher": null,
-      "room": null,
-      "scope": "general",
-      "raw_text": "Klasa 2a – sala nr 9"
-    },
-    {
-      "id": "2026-12-16:ogolne:9",
-      "date": "2026-12-16",
-      "class_name": null,
-      "lesson_numbers": [],
-      "group": null,
-      "teacher": null,
-      "room": null,
-      "scope": "general",
-      "raw_text": "Klasa 2b – sala nr 106"
-    },
-    {
-      "id": "2026-12-16:ogolne:10",
-      "date": "2026-12-16",
-      "class_name": null,
-      "lesson_numbers": [],
-      "group": null,
-      "teacher": null,
-      "room": null,
-      "scope": "general",
-      "raw_text": "Klasa 2c – sala 205"
-    },
-    {
-      "id": "2026-12-16:ogolne:11",
-      "date": "2026-12-16",
-      "class_name": null,
-      "lesson_numbers": [],
-      "group": null,
-      "teacher": null,
-      "room": null,
-      "scope": "general",
-      "raw_text": "Klasa 2cs – sala nr 207"
-    },
-    {
-      "id": "2026-12-16:ogolne:12",
-      "date": "2026-12-16",
-      "class_name": null,
-      "lesson_numbers": [],
-      "group": null,
-      "teacher": null,
-      "room": null,
-      "scope": "general",
-      "raw_text": "Klasa 3a – sala nr 112"
-    },
-    {
-      "id": "2026-12-16:ogolne:13",
-      "date": "2026-12-16",
-      "class_name": null,
-      "lesson_numbers": [],
-      "group": null,
-      "teacher": null,
-      "room": null,
-      "scope": "general",
-      "raw_text": "Klasa 3b – sala nr 113"
-    },
-    {
-      "id": "2026-12-16:ogolne:14",
-      "date": "2026-12-16",
-      "class_name": null,
-      "lesson_numbers": [],
-      "group": null,
-      "teacher": null,
-      "room": null,
-      "scope": "general",
-      "raw_text": "Klasa 4a – sala 210"
-    },
-    {
-      "id": "2026-12-16:ogolne:15",
-      "date": "2026-12-16",
-      "class_name": null,
-      "lesson_numbers": [],
-      "group": null,
-      "teacher": null,
-      "room": null,
-      "scope": "general",
-      "raw_text": "Klasa 4b – siłownia/ping pong"
-    },
-    {
-      "id": "2026-12-16:ogolne:16",
-      "date": "2026-12-16",
-      "class_name": null,
-      "lesson_numbers": [],
-      "group": null,
-      "teacher": null,
-      "room": null,
-      "scope": "general",
-      "raw_text": "Klasa 4c – sala 209"
-    },
-    {
-      "id": "2026-12-16:ogolne:17",
-      "date": "2026-12-16",
-      "class_name": null,
-      "lesson_numbers": [],
-      "group": null,
-      "teacher": null,
-      "room": null,
-      "scope": "general",
-      "raw_text": "Klasa 4d – spotkanie w innym terminie"
-    },
-    {
-      "id": "2026-12-16:ogolne:18",
-      "date": "2026-12-16",
-      "class_name": null,
+      "id": "2026-12-17:1B:4",
+      "date": "2026-12-17",
+      "class_name": "1B",
       "lesson_numbers": [
         3
       ],
-      "group": null,
-      "teacher": null,
-      "room": null,
+      "group": "1",
+      "teacher": "Krzykowska",
+      "room": "104",
       "scope": "lesson",
-      "raw_text": "Klasa 4e – lekcja 3 i 4 siłownia/ping pong"
+      "raw_text": "Lekcja 3 grupa 1 – zastępstwo podstawy p. Krzykowska s. 104"
     },
     {
-      "id": "2026-12-16:ogolne:19",
-      "date": "2026-12-16",
-      "class_name": null,
-      "lesson_numbers": [],
+      "id": "2026-12-17:1B:5",
+      "date": "2026-12-17",
+      "class_name": "1B",
+      "lesson_numbers": [
+        5
+      ],
       "group": null,
-      "teacher": null,
-      "room": null,
-      "scope": "general",
-      "raw_text": "Klasa 4f – sala nr 109"
+      "teacher": "Wesołowski",
+      "room": "207",
+      "scope": "lesson",
+      "raw_text": "Lekcja 5 – zastępstwo j. niemiecki p. Wesołowski s. 207"
     },
     {
-      "id": "2026-12-16:ogolne:20",
-      "date": "2026-12-16",
-      "class_name": null,
-      "lesson_numbers": [],
-      "group": null,
-      "teacher": null,
-      "room": null,
-      "scope": "general",
-      "raw_text": "klasa 4cs - sala nr 105"
-    },
-    {
-      "id": "2026-12-16:ogolne:21",
-      "date": "2026-12-16",
-      "class_name": null,
-      "lesson_numbers": [],
-      "group": null,
-      "teacher": null,
-      "room": null,
-      "scope": "general",
-      "raw_text": "Klasa 4p – sala nr 108"
-    },
-    {
-      "id": "2026-12-16:ogolne:22",
-      "date": "2026-12-16",
-      "class_name": null,
-      "lesson_numbers": [],
-      "group": null,
-      "teacher": null,
-      "room": null,
-      "scope": "general",
-      "raw_text": "Klasa 5a – spotkanie poza szkołą"
-    },
-    {
-      "id": "2026-12-16:ogolne:23",
-      "date": "2026-12-16",
-      "class_name": null,
-      "lesson_numbers": [],
-      "group": null,
-      "teacher": null,
-      "room": null,
-      "scope": "general",
-      "raw_text": "Klasa 5b – spotkanie w innym terminie"
-    },
-    {
-      "id": "2026-12-16:ogolne:24",
-      "date": "2026-12-16",
-      "class_name": null,
-      "lesson_numbers": [],
-      "group": null,
-      "teacher": null,
-      "room": null,
-      "scope": "general",
-      "raw_text": "Klasa 5c – spotkanie w innym terminie"
-    },
-    {
-      "id": "2026-12-16:ogolne:25",
-      "date": "2026-12-16",
-      "class_name": null,
-      "lesson_numbers": [],
-      "group": null,
-      "teacher": null,
-      "room": null,
-      "scope": "general",
-      "raw_text": "Klasa 5d – sala nr 206"
-    },
-    {
-      "id": "2026-12-16:ogolne:26",
-      "date": "2026-12-16",
-      "class_name": null,
-      "lesson_numbers": [],
-      "group": null,
-      "teacher": null,
-      "room": null,
-      "scope": "general",
-      "raw_text": "Klasa 5e – sala nr 212"
-    },
-    {
-      "id": "2026-12-16:ogolne:27",
-      "date": "2026-12-16",
-      "class_name": null,
-      "lesson_numbers": [],
-      "group": null,
-      "teacher": null,
-      "room": null,
-      "scope": "general",
-      "raw_text": "Poranne zajęcia 1 - 4 odbywają się zgodnie z planem lekcji i przydzielonymi zastępstwami"
-    },
-    {
-      "id": "2026-12-16:1A:28",
-      "date": "2026-12-16",
-      "class_name": "1A",
+      "id": "2026-12-17:1C:6",
+      "date": "2026-12-17",
+      "class_name": "1C",
       "lesson_numbers": [
         4
       ],
       "group": null,
       "teacher": "Musiałek",
-      "room": "108",
+      "room": "112",
       "scope": "lesson",
-      "raw_text": "Lekcja 4 – p. Musiałek zmiana sali na s. 108"
+      "raw_text": "Lekcja 4 – p. Musiałek zmiana sali na s. 112"
     },
     {
-      "id": "2026-12-16:1B:29",
-      "date": "2026-12-16",
-      "class_name": "1B",
-      "lesson_numbers": [],
+      "id": "2026-12-17:1CP:7",
+      "date": "2026-12-17",
+      "class_name": "1CP",
+      "lesson_numbers": [
+        3
+      ],
       "group": null,
+      "teacher": null,
+      "room": "103",
+      "scope": "lesson",
+      "raw_text": "Lekcja 3 – ks. Adamiak zmiana sali na s. 103"
+    },
+    {
+      "id": "2026-12-17:1CR:8",
+      "date": "2026-12-17",
+      "class_name": "1CR",
+      "lesson_numbers": [],
+      "group": "1",
       "teacher": null,
       "room": null,
       "scope": "class",
-      "raw_text": "Klasa rozpoczyna zajęcia od lekcji 4"
+      "raw_text": "Grupa 1 zwolniona do domu po lekcji 7"
     },
     {
-      "id": "2026-12-16:1B:30",
-      "date": "2026-12-16",
-      "class_name": "1B",
+      "id": "2026-12-17:2A:9",
+      "date": "2026-12-17",
+      "class_name": "2A",
       "lesson_numbers": [
-        2
+        5
       ],
-      "group": "2",
-      "teacher": "Ferdyn",
-      "room": null,
+      "group": "1",
+      "teacher": "Kempys",
+      "room": "SG3",
       "scope": "lesson",
-      "raw_text": "Lekcja 2 grupa 2 – p. Ferdyn zajęcia przeniesione na 18 XII l. 2"
+      "raw_text": "Lekcja 5 grupa 1 – zastępstwo WF p. Kempys s. SG3"
     },
     {
-      "id": "2026-12-16:1B:31",
-      "date": "2026-12-16",
-      "class_name": "1B",
+      "id": "2026-12-17:2A:10",
+      "date": "2026-12-17",
+      "class_name": "2A",
       "lesson_numbers": [
-        4
+        6
+      ],
+      "group": "1",
+      "teacher": "Kempys",
+      "room": "SG3",
+      "scope": "lesson",
+      "raw_text": "Lekcja 6 grupa 1 – zastępstwo WF p. Kempys s. SG3"
+    },
+    {
+      "id": "2026-12-17:2A:11",
+      "date": "2026-12-17",
+      "class_name": "2A",
+      "lesson_numbers": [
+        7,
+        8
       ],
       "group": null,
-      "teacher": "Schaefer",
-      "room": "212B",
+      "teacher": "Wąsowicz",
+      "room": "108",
       "scope": "lesson",
-      "raw_text": "Lekcja 4 całość – zastępstwo j. angielski p. Schaefer s. 212B"
+      "raw_text": "Lekcja 7, 8 – p. Wąsowicz zmiana sali na s. 108"
     },
     {
-      "id": "2026-12-16:1C:32",
-      "date": "2026-12-16",
-      "class_name": "1C",
+      "id": "2026-12-17:2B:12",
+      "date": "2026-12-17",
+      "class_name": "2B",
       "lesson_numbers": [
-        1
-      ],
-      "group": null,
-      "teacher": "Madalińska",
-      "room": "106",
-      "scope": "lesson",
-      "raw_text": "Lekcja 1 – p. Madalińska zmiana sali na s. 106"
-    },
-    {
-      "id": "2026-12-16:1C:33",
-      "date": "2026-12-16",
-      "class_name": "1C",
-      "lesson_numbers": [
-        3
+        5
       ],
       "group": null,
       "teacher": "Zając",
-      "room": "212B",
+      "room": "108",
       "scope": "lesson",
-      "raw_text": "Lekcja 3 – p. Zając zmiana sali na s. 212B"
+      "raw_text": "Lekcja 5 – p. Zając zmiana sali na s. 108"
     },
     {
-      "id": "2026-12-16:1CP:34",
-      "date": "2026-12-16",
-      "class_name": "1CP",
-      "lesson_numbers": [],
-      "group": "2",
-      "teacher": null,
-      "room": null,
-      "scope": "class",
-      "raw_text": "Grupa 2 rozpoczyna zajęcia od lekcji 2"
-    },
-    {
-      "id": "2026-12-16:1CP:35",
-      "date": "2026-12-16",
-      "class_name": "1CP",
-      "lesson_numbers": [
-        1
-      ],
-      "group": "2",
-      "teacher": "Ferdyn",
-      "room": null,
-      "scope": "lesson",
-      "raw_text": "Lekcja 1 grupa 2 – p. Ferdyn zajęcia przeniesione na 18 XII l. 1"
-    },
-    {
-      "id": "2026-12-16:1CP:36",
-      "date": "2026-12-16",
-      "class_name": "1CP",
-      "lesson_numbers": [
-        3
-      ],
-      "group": null,
-      "teacher": "Brodowska",
-      "room": "206",
-      "scope": "lesson",
-      "raw_text": "Lekcja 3 – zastępstwo geografia p. Brodowska s. 206"
-    },
-    {
-      "id": "2026-12-16:2B:37",
-      "date": "2026-12-16",
-      "class_name": "2B",
-      "lesson_numbers": [],
-      "group": "1",
-      "teacher": null,
-      "room": null,
-      "scope": "class",
-      "raw_text": "Grupa 1 rozpoczyna zajęcia od lekcji 2"
-    },
-    {
-      "id": "2026-12-16:2B:38",
-      "date": "2026-12-16",
-      "class_name": "2B",
+      "id": "2026-12-17:2C:13",
+      "date": "2026-12-17",
+      "class_name": "2C",
       "lesson_numbers": [
         2
       ],
-      "group": "1",
-      "teacher": "Wieczorek",
-      "room": "207",
+      "group": null,
+      "teacher": "Ibrom",
+      "room": "206",
       "scope": "lesson",
-      "raw_text": "Lekcja 2 grupa 1 – p. Wieczorek zmiana sali na s. 207"
+      "raw_text": "Lekcja 2 – p. Ibrom zmiana sali na s. 206"
     },
     {
-      "id": "2026-12-16:2B:39",
-      "date": "2026-12-16",
-      "class_name": "2B",
-      "lesson_numbers": [
-        3
-      ],
-      "group": "1",
-      "teacher": "Wieczorek",
-      "room": "207",
-      "scope": "lesson",
-      "raw_text": "Lekcja 3 grupa 1 – p. Wieczorek s. 207 zajęcia przeniesione z lekcji 1"
-    },
-    {
-      "id": "2026-12-16:2B:40",
-      "date": "2026-12-16",
-      "class_name": "2B",
-      "lesson_numbers": [
-        4
-      ],
-      "group": "2",
-      "teacher": "Strzelec",
-      "room": "biblioteka",
-      "scope": "lesson",
-      "raw_text": "Lekcja 4 grupa 2 – zajęcia z bibliotekarzem p. Strzelec s. biblioteka"
-    },
-    {
-      "id": "2026-12-16:2C:41",
-      "date": "2026-12-16",
+      "id": "2026-12-17:2C:14",
+      "date": "2026-12-17",
       "class_name": "2C",
       "lesson_numbers": [
         4
       ],
-      "group": null,
-      "teacher": "Ibrom",
-      "room": "205",
+      "group": "1",
+      "teacher": "Strzelec",
+      "room": "biblioteka",
       "scope": "lesson",
-      "raw_text": "Lekcja 4 – p. Ibrom zmiana sali na s. 205"
+      "raw_text": "Lekcja 4 grupa 1 – zajęcia z bibliotekarzem p. Strzelec s. biblioteka"
     },
     {
-      "id": "2026-12-16:2CS:42",
-      "date": "2026-12-16",
-      "class_name": "2CS",
-      "lesson_numbers": [],
-      "group": null,
-      "teacher": null,
-      "room": null,
-      "scope": "class",
-      "raw_text": "Klasa rozpoczyna zajęcia od lekcji 2"
-    },
-    {
-      "id": "2026-12-16:2CS:43",
-      "date": "2026-12-16",
-      "class_name": "2CS",
+      "id": "2026-12-17:2C:15",
+      "date": "2026-12-17",
+      "class_name": "2C",
       "lesson_numbers": [
-        3
+        7
       ],
-      "group": null,
-      "teacher": "Ibrom",
-      "room": "205",
-      "scope": "lesson",
-      "raw_text": "Lekcja 3 – p. Ibrom zmiana sali na s. 205"
-    },
-    {
-      "id": "2026-12-16:2CS:44",
-      "date": "2026-12-16",
-      "class_name": "2CS",
-      "lesson_numbers": [
-        4
-      ],
-      "group": null,
-      "teacher": "Wieczorek",
+      "group": "1",
+      "teacher": "Adamczyk",
       "room": "207",
       "scope": "lesson",
-      "raw_text": "Lekcja 4 całość – zastępstwo j. angielski p. Wieczorek s. 207"
+      "raw_text": "Lekcja 7 grupa 1 – zajęcia z pedagogiem p. Adamczyk s. 207."
     },
     {
-      "id": "2026-12-16:3A:45",
-      "date": "2026-12-16",
+      "id": "2026-12-17:2CS:16",
+      "date": "2026-12-17",
+      "class_name": "2CS",
+      "lesson_numbers": [
+        5
+      ],
+      "group": null,
+      "teacher": null,
+      "room": "112",
+      "scope": "lesson",
+      "raw_text": "Lekcja 5 – warsztaty EPAS s. 112"
+    },
+    {
+      "id": "2026-12-17:2CS:17",
+      "date": "2026-12-17",
+      "class_name": "2CS",
+      "lesson_numbers": [
+        6
+      ],
+      "group": null,
+      "teacher": "Zając",
+      "room": "108",
+      "scope": "lesson",
+      "raw_text": "Lekcja 6 – p. Zając zmiana sali na s. 108"
+    },
+    {
+      "id": "2026-12-17:3A:18",
+      "date": "2026-12-17",
       "class_name": "3A",
       "lesson_numbers": [
-        2,
-        3
+        8,
+        9
       ],
       "group": null,
       "teacher": "Madalińska",
-      "room": "106",
+      "room": "109",
       "scope": "lesson",
-      "raw_text": "Lekcja 2, 3 – p. Madalińska zmiana sali na s. 106"
+      "raw_text": "Lekcja 8, 9 – p. Madalińska zmiana sali na s. 109"
     },
     {
-      "id": "2026-12-16:3B:46",
-      "date": "2026-12-16",
+      "id": "2026-12-17:3B:19",
+      "date": "2026-12-17",
+      "class_name": "3B",
+      "lesson_numbers": [
+        1,
+        2
+      ],
+      "group": null,
+      "teacher": "Madalińska",
+      "room": "109",
+      "scope": "lesson",
+      "raw_text": "Lekcja 1, 2 – p. Madalińska zmiana sali na s. 109"
+    },
+    {
+      "id": "2026-12-17:3B:20",
+      "date": "2026-12-17",
       "class_name": "3B",
       "lesson_numbers": [
         4
       ],
       "group": null,
-      "teacher": "Madalińska",
-      "room": "106",
+      "teacher": "Mzyk-",
+      "room": "113",
       "scope": "lesson",
-      "raw_text": "Lekcja 4 – p. Madalińska zmiana sali na s. 106"
+      "raw_text": "Lekcja 4 – zastępstwo historia p. Mzyk-Porada s. 113"
     },
     {
-      "id": "2026-12-16:4A:47",
-      "date": "2026-12-16",
+      "id": "2026-12-17:3B:21",
+      "date": "2026-12-17",
+      "class_name": "3B",
+      "lesson_numbers": [
+        7
+      ],
+      "group": null,
+      "teacher": "Madalińska",
+      "room": "109",
+      "scope": "lesson",
+      "raw_text": "Lekcja 7 – p. Madalińska zmiana sali na s. 109"
+    },
+    {
+      "id": "2026-12-17:4A:22",
+      "date": "2026-12-17",
       "class_name": "4A",
       "lesson_numbers": [
+        3,
         4
       ],
       "group": null,
-      "teacher": "Kempys",
+      "teacher": "Ibrom",
       "room": "206",
       "scope": "lesson",
-      "raw_text": "Lekcja 4 – zastępstwo p. Kempys s. 206"
+      "raw_text": "Lekcja 3, 4 – p. Ibrom zmiana sali na s. 206"
     },
     {
-      "id": "2026-12-16:4C:48",
-      "date": "2026-12-16",
+      "id": "2026-12-17:4C:23",
+      "date": "2026-12-17",
       "class_name": "4C",
       "lesson_numbers": [
-        1,
-        2,
+        5,
+        6
+      ],
+      "group": null,
+      "teacher": "Madalińska",
+      "room": "109",
+      "scope": "lesson",
+      "raw_text": "Lekcja 5, 6 – p. Madalińska zmiana sali na s. 109"
+    },
+    {
+      "id": "2026-12-17:4C:24",
+      "date": "2026-12-17",
+      "class_name": "4C",
+      "lesson_numbers": [
+        8
+      ],
+      "group": null,
+      "teacher": null,
+      "room": "112",
+      "scope": "lesson",
+      "raw_text": "Lekcja 8 – ks. Adamiak zmiana sali na s. 112"
+    },
+    {
+      "id": "2026-12-17:4E:25",
+      "date": "2026-12-17",
+      "class_name": "4E",
+      "lesson_numbers": [
         3,
         4
       ],
       "group": null,
-      "teacher": "Bębnik",
+      "teacher": "Madalińska",
+      "room": "109",
+      "scope": "lesson",
+      "raw_text": "Lekcja 3, 4 – p. Madalińska zmiana sali na s. 109"
+    },
+    {
+      "id": "2026-12-17:4E:26",
+      "date": "2026-12-17",
+      "class_name": "4E",
+      "lesson_numbers": [
+        5
+      ],
+      "group": null,
+      "teacher": "Czyż",
       "room": "209",
       "scope": "lesson",
-      "raw_text": "Lekcja 1, 2, 3, 4 całość – zastępstwo p. Bębnik s. 209"
+      "raw_text": "Lekcja 5 – zastępstwo p. Czyż s. 209"
     },
     {
-      "id": "2026-12-16:4D:49",
-      "date": "2026-12-16",
-      "class_name": "4D",
-      "lesson_numbers": [
-        3,
-        4
-      ],
-      "group": null,
-      "teacher": "Krużołek",
-      "room": "105",
-      "scope": "lesson",
-      "raw_text": "Lekcja 3, 4 – p. Krużołek zmiana sali na s. 105"
-    },
-    {
-      "id": "2026-12-16:4F:50",
-      "date": "2026-12-16",
+      "id": "2026-12-17:4F:27",
+      "date": "2026-12-17",
       "class_name": "4F",
       "lesson_numbers": [
-        2,
         3
       ],
       "group": "1",
       "teacher": "Ducka",
       "room": "111",
       "scope": "lesson",
-      "raw_text": "Lekcja 2, 3 grupa 1 – p. Ducka zmiana sali na s. 111"
+      "raw_text": "Lekcja 3 grupa 1 – p. Ducka zmiana sali na s. 111"
     },
     {
-      "id": "2026-12-16:4F:51",
-      "date": "2026-12-16",
+      "id": "2026-12-17:4F:28",
+      "date": "2026-12-17",
+      "class_name": "4F",
+      "lesson_numbers": [
+        4
+      ],
+      "group": "2",
+      "teacher": "Ducka",
+      "room": "111",
+      "scope": "lesson",
+      "raw_text": "Lekcja 4 grupa 2 – p. Ducka zmiana sali na s. 111"
+    },
+    {
+      "id": "2026-12-17:4F:29",
+      "date": "2026-12-17",
+      "class_name": "4F",
+      "lesson_numbers": [
+        5
+      ],
+      "group": "2",
+      "teacher": "Ducka",
+      "room": "111",
+      "scope": "lesson",
+      "raw_text": "Lekcja 5 grupa 2 – p. Ducka zmiana sali na s. 111"
+    },
+    {
+      "id": "2026-12-17:4F:30",
+      "date": "2026-12-17",
       "class_name": "4F",
       "lesson_numbers": [],
       "group": null,
       "teacher": null,
       "room": null,
       "scope": "class",
-      "raw_text": "Próbny egzamin maturalny z języka angielskiego - start godz. 8:00, obecność w szkole najpóźniej o godz. 7:30"
+      "raw_text": "Próbny egzamin maturalny z języka polskiego - start godz. 9:00, obecność w szkole najpóźniej o godz. 8:30"
     },
     {
-      "id": "2026-12-16:4F:52",
-      "date": "2026-12-16",
+      "id": "2026-12-17:4F:31",
+      "date": "2026-12-17",
       "class_name": "4F",
       "lesson_numbers": [],
       "group": null,
@@ -627,23 +408,49 @@
       "raw_text": "4CS – aula"
     },
     {
-      "id": "2026-12-16:4F:53",
-      "date": "2026-12-16",
+      "id": "2026-12-17:4F:32",
+      "date": "2026-12-17",
       "class_name": "4F",
       "lesson_numbers": [
-        2,
         3,
-        4
+        4,
+        5
       ],
       "group": null,
-      "teacher": "O. Madeja",
+      "teacher": "Wieczorek",
       "room": null,
       "scope": "lesson",
-      "raw_text": "lekcja 2 – p. O. Madeja, lekcja 3 – p. O. Madeja, lekcja 4 – p. Ducka"
+      "raw_text": "lekcja 3 – p. Wieczorek, lekcja 4 – p. Totoś, lekcja 5 – p."
     },
     {
-      "id": "2026-12-16:4F:54",
-      "date": "2026-12-16",
+      "id": "2026-12-17:4F:33",
+      "date": "2026-12-17",
+      "class_name": "4F",
+      "lesson_numbers": [
+        6
+      ],
+      "group": null,
+      "teacher": null,
+      "room": null,
+      "scope": "lesson",
+      "raw_text": "Bębnik, lekcja 6 – p."
+    },
+    {
+      "id": "2026-12-17:4F:34",
+      "date": "2026-12-17",
+      "class_name": "4F",
+      "lesson_numbers": [
+        7
+      ],
+      "group": null,
+      "teacher": "Ducka",
+      "room": null,
+      "scope": "lesson",
+      "raw_text": "Ducka, lekcja 7 – p. Ducka"
+    },
+    {
+      "id": "2026-12-17:4F:35",
+      "date": "2026-12-17",
       "class_name": "4F",
       "lesson_numbers": [],
       "group": null,
@@ -653,23 +460,37 @@
       "raw_text": "4P – sala ST"
     },
     {
-      "id": "2026-12-16:4F:55",
-      "date": "2026-12-16",
+      "id": "2026-12-17:4F:36",
+      "date": "2026-12-17",
       "class_name": "4F",
       "lesson_numbers": [
-        2,
         3,
-        4
+        4,
+        5
       ],
       "group": null,
-      "teacher": "Ibrom",
+      "teacher": "Kempys",
       "room": null,
       "scope": "lesson",
-      "raw_text": "lekcja 2 – p. Ibrom, lekcja 3 – p. Mzyk-Porada, lekcja 4 – p. Gurowiec"
+      "raw_text": "lekcja 3 – p. Kempys, lekcja 4 – p. Kempys, lekcja 5 – p."
     },
     {
-      "id": "2026-12-16:4F:56",
-      "date": "2026-12-16",
+      "id": "2026-12-17:4F:37",
+      "date": "2026-12-17",
+      "class_name": "4F",
+      "lesson_numbers": [
+        6,
+        7
+      ],
+      "group": null,
+      "teacher": "Gurowiec",
+      "room": null,
+      "scope": "lesson",
+      "raw_text": "Gurowiec, lekcja 6 – p. Gurowiec, lekcja 7 – p. Gurowiec"
+    },
+    {
+      "id": "2026-12-17:4F:38",
+      "date": "2026-12-17",
       "class_name": "4F",
       "lesson_numbers": [],
       "group": null,
@@ -679,23 +500,49 @@
       "raw_text": "5A – sala nr 11"
     },
     {
-      "id": "2026-12-16:4F:57",
-      "date": "2026-12-16",
+      "id": "2026-12-17:4F:39",
+      "date": "2026-12-17",
       "class_name": "4F",
       "lesson_numbers": [
-        2,
         3,
-        4
+        4,
+        5
       ],
       "group": null,
-      "teacher": "Ferdyn",
+      "teacher": "Głowacka",
       "room": null,
       "scope": "lesson",
-      "raw_text": "lekcja 2 – p. Ferdyn, lekcja 3 – p. Ferdyn, lekcja 4 – p. Gadacz"
+      "raw_text": "lekcja 3 – p. Głowacka, lekcja 4 – p. Głowacka, lekcja 5 – p."
     },
     {
-      "id": "2026-12-16:4F:58",
-      "date": "2026-12-16",
+      "id": "2026-12-17:4F:40",
+      "date": "2026-12-17",
+      "class_name": "4F",
+      "lesson_numbers": [
+        6
+      ],
+      "group": null,
+      "teacher": null,
+      "room": null,
+      "scope": "lesson",
+      "raw_text": "Ibrom, lekcja 6 – p."
+    },
+    {
+      "id": "2026-12-17:4F:41",
+      "date": "2026-12-17",
+      "class_name": "4F",
+      "lesson_numbers": [
+        7
+      ],
+      "group": null,
+      "teacher": "Krajcer",
+      "room": null,
+      "scope": "lesson",
+      "raw_text": "Walaszek, lekcja 7 – p. Krajcer"
+    },
+    {
+      "id": "2026-12-17:4F:42",
+      "date": "2026-12-17",
       "class_name": "4F",
       "lesson_numbers": [],
       "group": null,
@@ -705,23 +552,37 @@
       "raw_text": "5B – sala nr 107"
     },
     {
-      "id": "2026-12-16:4F:59",
-      "date": "2026-12-16",
+      "id": "2026-12-17:4F:43",
+      "date": "2026-12-17",
       "class_name": "4F",
       "lesson_numbers": [
-        2,
         3,
-        4
+        4,
+        5,
+        6
       ],
       "group": null,
       "teacher": "Wąsowicz",
       "room": null,
       "scope": "lesson",
-      "raw_text": "lekcja 2 – p. Wąsowicz, lekcja 3 – p. Gowin, lekcja 4 – p. Gowin"
+      "raw_text": "lekcja 3 – p. Wąsowicz, lekcja 4 – p. Wąsowicz, lekcja 5 – p. Wąsowicz, lekcja 6 – p."
     },
     {
-      "id": "2026-12-16:4F:60",
-      "date": "2026-12-16",
+      "id": "2026-12-17:4F:44",
+      "date": "2026-12-17",
+      "class_name": "4F",
+      "lesson_numbers": [
+        7
+      ],
+      "group": null,
+      "teacher": "Goj",
+      "room": null,
+      "scope": "lesson",
+      "raw_text": "Wąsowicz, lekcja 7 – p. Goj"
+    },
+    {
+      "id": "2026-12-17:4F:45",
+      "date": "2026-12-17",
       "class_name": "4F",
       "lesson_numbers": [],
       "group": null,
@@ -731,34 +592,50 @@
       "raw_text": "5C – sala nr 110"
     },
     {
-      "id": "2026-12-16:4F:61",
-      "date": "2026-12-16",
+      "id": "2026-12-17:4F:46",
+      "date": "2026-12-17",
       "class_name": "4F",
       "lesson_numbers": [
-        2,
         3,
-        4
+        4,
+        5,
+        6,
+        7
       ],
       "group": null,
-      "teacher": "Wachowiak",
+      "teacher": "Buczek",
       "room": null,
       "scope": "lesson",
-      "raw_text": "lekcja 2 – p. Wachowiak, lekcja 3 – p. Wachowiak, lekcja 4 – p. Wachowiak"
+      "raw_text": "lekcja 3 – p. Buczek, lekcja 4 – p. Walaszek, lekcja 5 – p. Maziarz, lekcja 6 – p. Maziarz, lekcja 7 – p. Buczek"
     },
     {
-      "id": "2026-12-16:4F:62",
-      "date": "2026-12-16",
+      "id": "2026-12-17:4F:47",
+      "date": "2026-12-17",
+      "class_name": "4F",
+      "lesson_numbers": [
+        8,
+        9
+      ],
+      "group": null,
+      "teacher": null,
+      "room": null,
+      "scope": "lesson",
+      "raw_text": "Lekcja 8, 9 – spotkanie klasowe w sali nr 113"
+    },
+    {
+      "id": "2026-12-17:4F:48",
+      "date": "2026-12-17",
       "class_name": "4F",
       "lesson_numbers": [],
       "group": null,
       "teacher": null,
       "room": null,
       "scope": "class",
-      "raw_text": "5D przydziały do następujących sal:"
+      "raw_text": "5D rozdzielona na następujące sale:"
     },
     {
-      "id": "2026-12-16:4F:63",
-      "date": "2026-12-16",
+      "id": "2026-12-17:4F:49",
+      "date": "2026-12-17",
       "class_name": "4F",
       "lesson_numbers": [],
       "group": null,
@@ -768,8 +645,8 @@
       "raw_text": "- aula - numery od 1 do 7 i od 9 do 15"
     },
     {
-      "id": "2026-12-16:4F:64",
-      "date": "2026-12-16",
+      "id": "2026-12-17:4F:50",
+      "date": "2026-12-17",
       "class_name": "4F",
       "lesson_numbers": [],
       "group": null,
@@ -779,8 +656,8 @@
       "raw_text": "- sala ST - numery od 16 do 21"
     },
     {
-      "id": "2026-12-16:4F:65",
-      "date": "2026-12-16",
+      "id": "2026-12-17:4F:51",
+      "date": "2026-12-17",
       "class_name": "4F",
       "lesson_numbers": [],
       "group": null,
@@ -790,8 +667,8 @@
       "raw_text": "- sala nr 9 - numer 8"
     },
     {
-      "id": "2026-12-16:4F:66",
-      "date": "2026-12-16",
+      "id": "2026-12-17:4F:52",
+      "date": "2026-12-17",
       "class_name": "4F",
       "lesson_numbers": [],
       "group": null,
@@ -801,8 +678,8 @@
       "raw_text": "- sala nr 11 - numery od 22 do 25"
     },
     {
-      "id": "2026-12-16:4F:67",
-      "date": "2026-12-16",
+      "id": "2026-12-17:4F:53",
+      "date": "2026-12-17",
       "class_name": "4F",
       "lesson_numbers": [],
       "group": null,
@@ -812,8 +689,8 @@
       "raw_text": "- sala nr 107 - numery od 26 do 29"
     },
     {
-      "id": "2026-12-16:4F:68",
-      "date": "2026-12-16",
+      "id": "2026-12-17:4F:54",
+      "date": "2026-12-17",
       "class_name": "4F",
       "lesson_numbers": [],
       "group": null,
@@ -823,8 +700,19 @@
       "raw_text": "- sala nr 110 - numery od 30 do 31"
     },
     {
-      "id": "2026-12-16:4F:69",
-      "date": "2026-12-16",
+      "id": "2026-12-17:4F:55",
+      "date": "2026-12-17",
+      "class_name": "4F",
+      "lesson_numbers": [],
+      "group": null,
+      "teacher": null,
+      "room": null,
+      "scope": "class",
+      "raw_text": "Klasa zwolniona do domu po lekcji 7"
+    },
+    {
+      "id": "2026-12-17:4F:56",
+      "date": "2026-12-17",
       "class_name": "4F",
       "lesson_numbers": [],
       "group": null,
@@ -834,19 +722,21 @@
       "raw_text": "5E – sala nr 9"
     },
     {
-      "id": "2026-12-16:4F:70",
-      "date": "2026-12-16",
+      "id": "2026-12-17:4F:57",
+      "date": "2026-12-17",
       "class_name": "4F",
       "lesson_numbers": [
-        2,
         3,
-        4
+        4,
+        5,
+        6,
+        7
       ],
       "group": null,
-      "teacher": "Bubel",
+      "teacher": "O. Madeja",
       "room": null,
       "scope": "lesson",
-      "raw_text": "lekcja 2 – p. Bubel, lekcja 3 – p. Strzelec, lekcja 4 – p. Czaplik"
+      "raw_text": "lekcja 3 – p. O. Madeja, lekcja 4 – p. Gawin, lekcja 5 – p. Gawin, lekcja 6 – p. Krużołek, lekcja 7 – p. Krużołek"
     }
   ]
 }
